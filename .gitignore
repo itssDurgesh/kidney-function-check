@@ -1,0 +1,4 @@
+# Papers stay on your computer
+*.pdf
+
+.claude/
